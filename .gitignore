@@ -1,0 +1,6 @@
+node_modules/
+dist/
+artifacts/*.webm
+artifacts/*.wav
+artifacts/frames/
+.DS_Store
